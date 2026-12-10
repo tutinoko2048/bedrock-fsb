@@ -7,13 +7,14 @@
     "dev": "vp dev",
     "build": "tsc && vp build",
     "preview": "vp preview",
-    "deploy": "wrangler deploy"
+    "deploy": "cf deploy"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.1",
     "@types/node": "^26.6.11",
+    "cf": "^1.0.0",
     "typescript": "~7.0.2",
     "vite": "catalog:",
-    "vite-plus": "catalog:",
-    "wrangler": "^4.172.1"
+    "vite-plus": "catalog:"
   }
 }
